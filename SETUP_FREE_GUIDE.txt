@@ -1,7 +1,7 @@
 ================================================================================
 NH DEVELOPER — TELEGRAM FREE VIDEO HOST (STREAM + DOWNLOAD LINK GENERATOR)
 Package: NH_TG_Stream_Host_Free_v1.zip (Complete 5-File Server Pack)
-Official Telegram Channel: https://t.me/htmlmovievg (@htmlmovievg)
+Official Telegram Channel: https://t.me/CARTOONFUNNY04 (@CARTOONFUNNY04)
 ================================================================================
 
 OVERVIEW
@@ -9,7 +9,7 @@ OVERVIEW
 Turn Telegram into your own Unlimited Free Video Hosting Server (₹0/month) with:
 - 1 GB to 4 GB Large Movie Support (Bypasses normal 20 MB Bot API limit)
 - Pyrogram MTProto 1 MB Chunk Streaming + aiohttp HTTP 206 Partial Content
-- Instant Forward/Rewind Seeking in NH BOX App (Media3 ExoPlayer), VLC, MX & Web
+- Instant Forward/Rewind Seeking in SK ANIME App (Media3 ExoPlayer), VLC, MX & Web
 - High-Speed Direct Download Links (Browser / IDM / ADM)
 - HMAC-SHA256 Signed URL Security (Prevents link scraping/guessing)
 
@@ -95,14 +95,14 @@ Render's free plan sleeps after 15 minutes of inactivity. To keep it awake 24x7:
    - Monitoring Interval: Every 5 minutes
 3. Click "Create Monitor". Your server will now stay active 24x7!
 
-STEP 6: GENERATE LINKS & PLAY IN NH BOX APP
+STEP 6: GENERATE LINKS & PLAY IN SK ANIME APP
 -------------------------------------------
 1. Open your Telegram bot and forward/upload any large movie file (MP4/MKV).
 2. Within 1 second, the bot archives the movie in BIN_CHANNEL and replies with:
    - 🚀 Direct Stream Link:   https://nh-tg.onrender.com/stream/42/<sig>.mp4
    - 📥 Direct Download Link: https://nh-tg.onrender.com/dl/42/<sig>.mp4
    - ▶️ Watch Online Button:  https://nh-tg.onrender.com/watch/42/<sig>.mp4
-3. Paste the Stream Link into your NH BOX Admin Panel (Video URL box) for instant
+3. Paste the Stream Link into your SK ANIME Admin Panel (Video URL box) for instant
    1080p HD streaming and fast offline downloads!
 
 PRO SCALING TIPS (OPTIONAL ENVIRONMENT VARIABLES)

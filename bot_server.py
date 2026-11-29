@@ -5,8 +5,8 @@
 NH DEVELOPER — TELEGRAM FREE VIDEO HOST (STREAM + DOWNLOAD LINK GENERATOR)
 File: bot_server.py
 Architecture: Pyrogram MTProto (1 MB Chunk Streamer) + aiohttp HTTP 206 Server
-Compatible with: NH BOX Android App (Media3 ExoPlayer), VLC, MX Player, Web, IDM
-Official Channel: https://t.me/htmlmovievg (@htmlmovievg)
+Compatible with: SK ANIME Android App (Media3 ExoPlayer), VLC, MX Player, Web, IDM
+Official Channel: https://t.me/CARTOONFUNNY04 (@CARTOONFUNNY04)
 ================================================================================
 """
 
@@ -367,7 +367,7 @@ async def watch_handler(request: web.Request) -> web.Response:
     <video controls autoplay preload="metadata" src="{stream_url}"></video>
     <div class="actions">
       <a class="btn btn-dl" href="{dl_url}">📥 Fast Direct Download ({size_str})</a>
-      <button class="btn btn-copy" onclick="navigator.clipboard.writeText('{stream_url}');this.textContent='✓ Copied Stream URL!';">📋 Copy Stream Link (NH BOX / VLC)</button>
+      <button class="btn btn-copy" onclick="navigator.clipboard.writeText('{stream_url}');this.textContent='✓ Copied Stream URL!';">📋 Copy Stream Link (SK ANIME / VLC)</button>
     </div>
   </div>
 </body>
@@ -396,7 +396,7 @@ async def index_handler(request: web.Request) -> web.Response:
         "workers_online": len(clients),
         "uptime_seconds": uptime_sec,
         "health_endpoint": f"{BASE_URL}/health",
-        "channel": "https://t.me/htmlmovievg",
+        "channel": "https://t.me/CARTOONFUNNY04",
     })
 
 
@@ -410,16 +410,16 @@ def register_bot_handlers(primary_bot: Client):
             "🚀 **NH DEVELOPER — Telegram Free Video Host is LIVE!**\n\n"
             "Forward or upload any **Video, Movie (1 GB – 4 GB MP4/MKV), Audio, or Document** "
             "to me and I will instantly generate:\n"
-            "• 🚀 **Direct Stream Link** (`HTTP 206` for NH BOX / Media3 ExoPlayer / VLC)\n"
+            "• 🚀 **Direct Stream Link** (`HTTP 206` for SK ANIME / Media3 ExoPlayer / VLC)\n"
             "• 📥 **Direct Download Link** (High-Speed Browser / IDM / ADM)\n"
             "• ▶️ **Watch Online Web Player**\n\n"
-            "📢 **Official Channel:** @htmlmovievg"
+            "📢 **Official Channel:** @CARTOONFUNNY04"
         )
         await message.reply_text(
             text,
             disable_web_page_preview=True,
             reply_markup=InlineKeyboardMarkup([
-                [InlineKeyboardButton("📢 Join NH Developer Telegram", url="https://t.me/htmlmovievg")]
+                [InlineKeyboardButton("📢 Join NH Developer Telegram", url="https://t.me/CARTOONFUNNY04")]
             ]),
         )
 
@@ -474,7 +474,7 @@ def register_bot_handlers(primary_bot: Client):
             "✅ **Your File is Ready for Unlimited Streaming & Download!**\n\n"
             f"🎬 **File Name:** `{file_name}`\n"
             f"📦 **File Size:** `{size_str}`  •  **ID:** `#{msg_id}`\n\n"
-            f"🚀 **Direct Stream Link (NH BOX / ExoPlayer / VLC):**\n`{stream_link}`\n\n"
+            f"🚀 **Direct Stream Link (SK ANIME / ExoPlayer / VLC):**\n`{stream_link}`\n\n"
             f"📥 **Direct Download Link (Browser / ADM / IDM):**\n`{dl_link}`"
         )
 
