@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 ================================================================================
-NH DEVELOPER — TELEGRAM FREE VIDEO HOST (STREAM + DOWNLOAD LINK GENERATOR)
+SK ANIME — TELEGRAM FREE VIDEO HOST (STREAM + DOWNLOAD LINK GENERATOR)
 File: bot_server.py
 Architecture: Pyrogram MTProto (1 MB Chunk Streamer) + aiohttp HTTP 206 Server
 Compatible with: SK ANIME Android App (Media3 ExoPlayer), VLC, MX Player, Web, IDM
